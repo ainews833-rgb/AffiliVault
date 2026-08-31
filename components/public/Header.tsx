@@ -307,16 +307,6 @@ function HeaderInner({ categories = [], settings }: HeaderProps) {
             Top Picks
           </Link>
 
-          {/* Admin CMS Access Button */}
-          <Link
-            href="/admin"
-            id="admin-panel-direct-btn"
-            className="inline-flex items-center gap-1.5 bg-slate-900 hover:bg-slate-800 text-slate-100 text-xs font-bold px-3 py-2 rounded-xl transition-all shadow-sm border border-slate-800 hover:border-slate-700 group"
-          >
-            <Lock className="w-3.5 h-3.5 text-indigo-400 group-hover:rotate-6 transition-transform" />
-            <span>Admin CMS</span>
-          </Link>
-
           {/* Mobile Menu Button */}
           <button
             id="mobile-menu-toggle-btn"
@@ -416,13 +406,6 @@ function HeaderInner({ categories = [], settings }: HeaderProps) {
                 className="flex items-center gap-2 p-2.5 rounded-xl bg-amber-50 text-amber-900 font-bold text-xs hover:bg-amber-100"
               >
                 <Award className="w-4 h-4 text-amber-600" /> Editor&apos;s Picks
-              </Link>
-              <Link
-                href="/admin"
-                onClick={() => setIsMobileMenuOpen(false)}
-                className="flex items-center gap-2 p-2.5 rounded-xl bg-slate-900 text-white font-bold text-xs hover:bg-slate-800"
-              >
-                <Lock className="w-4 h-4 text-indigo-400" /> Admin CMS
               </Link>
             </div>
 

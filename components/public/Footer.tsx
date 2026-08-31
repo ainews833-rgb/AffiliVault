@@ -109,7 +109,6 @@ export default function Footer({ settings, categories = [] }: FooterProps) {
             <Link href="/products?trending=true" className="text-slate-400 hover:text-white transition-colors">Trending Deals</Link>
             <Link href="/products?featured=true" className="text-slate-400 hover:text-white transition-colors">Editor&apos;s Picks</Link>
             <Link href="/products?badge=Best+Seller" className="text-slate-400 hover:text-white transition-colors">Best Sellers</Link>
-            <Link href="/admin" className="text-amber-400 hover:text-amber-300 font-bold transition-colors">Admin Dashboard CMS</Link>
           </div>
 
           {/* Top Departments */}

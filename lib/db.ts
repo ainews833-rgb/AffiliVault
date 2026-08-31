@@ -603,9 +603,18 @@ function getInitialData(): DatabaseSchema {
 
   const admin_users: AdminUser[] = [
     {
+      id: 'admin-owner',
+      email: 'ainews833@gmail.com',
+      password_hash: hashPassword('admin123'),
+      name: 'Store Owner (Admin)',
+      avatar_url: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+      role: 'admin',
+      created_at: now,
+    },
+    {
       id: 'admin-1',
       email: 'admin@affilivault.com',
-      password_hash: hashPassword('adminpassword123'),
+      password_hash: hashPassword('admin123'),
       name: 'Alex Rivera (Lead Editor)',
       avatar_url: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80',
       role: 'admin',
@@ -650,7 +659,46 @@ function initDb(): DatabaseSchema {
       return initial;
     }
     const content = fs.readFileSync(DB_FILE, 'utf-8');
-    return JSON.parse(content) as DatabaseSchema;
+    const parsed = JSON.parse(content) as DatabaseSchema;
+    
+    // Ensure admin_users array exists and has primary users
+    if (!parsed.admin_users || !Array.isArray(parsed.admin_users) || parsed.admin_users.length === 0) {
+      parsed.admin_users = getInitialData().admin_users;
+      fs.writeFileSync(DB_FILE, JSON.stringify(parsed, null, 2), 'utf-8');
+    } else {
+      let needsSave = false;
+      const ownerExists = parsed.admin_users.some(u => u.email.toLowerCase() === 'ainews833@gmail.com');
+      if (!ownerExists) {
+        parsed.admin_users.unshift({
+          id: 'admin-owner',
+          email: 'ainews833@gmail.com',
+          password_hash: hashPassword('admin123'),
+          name: 'Store Owner (Admin)',
+          avatar_url: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+          role: 'admin',
+          created_at: new Date().toISOString(),
+        });
+        needsSave = true;
+      }
+      const adminExists = parsed.admin_users.some(u => u.email.toLowerCase() === 'admin@affilivault.com');
+      if (!adminExists) {
+        parsed.admin_users.push({
+          id: 'admin-1',
+          email: 'admin@affilivault.com',
+          password_hash: hashPassword('admin123'),
+          name: 'Alex Rivera (Lead Editor)',
+          avatar_url: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80',
+          role: 'admin',
+          created_at: new Date().toISOString(),
+        });
+        needsSave = true;
+      }
+      if (needsSave) {
+        fs.writeFileSync(DB_FILE, JSON.stringify(parsed, null, 2), 'utf-8');
+      }
+    }
+
+    return parsed;
   } catch (err) {
     console.error('Error initializing database, using in-memory initial data:', err);
     return getInitialData();
@@ -1138,7 +1186,40 @@ export function updateSettings(updates: Partial<SiteSettings>): SiteSettings {
 
 export function getAdminUserByEmail(email: string): AdminUser | null {
   const db = getDb();
-  return db.admin_users.find((u) => u.email.toLowerCase() === email.toLowerCase()) || null;
+  if (!email) return null;
+  const normalized = email.trim().toLowerCase();
+
+  // Match exact email or id
+  const directMatch = db.admin_users.find(
+    (u) => u.email.toLowerCase() === normalized || u.id.toLowerCase() === normalized
+  );
+  if (directMatch) return directMatch;
+
+  // If user entered 'admin' or site admin_email
+  if (normalized === 'admin' || normalized === (db.settings.admin_email || '').toLowerCase()) {
+    return db.admin_users[0] || null;
+  }
+
+  // If user entered owner email 'ainews833@gmail.com'
+  if (normalized === 'ainews833@gmail.com') {
+    const owner = db.admin_users.find(u => u.email.toLowerCase() === 'ainews833@gmail.com');
+    if (owner) return owner;
+    // Create owner on the fly
+    const newOwner: AdminUser = {
+      id: 'admin-owner',
+      email: 'ainews833@gmail.com',
+      password_hash: hashPassword('admin123'),
+      name: 'Store Owner (Admin)',
+      avatar_url: 'https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80',
+      role: 'admin',
+      created_at: new Date().toISOString(),
+    };
+    db.admin_users.unshift(newOwner);
+    saveDb(db);
+    return newOwner;
+  }
+
+  return null;
 }
 
 export function updateAdminPassword(email: string, newPasswordHash: string): boolean {

@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
-import { Lock, Mail, ArrowRight, ShieldCheck, Sparkles, KeyRound } from 'lucide-react';
+import { Lock, Mail, ArrowRight, ShieldCheck, Sparkles, KeyRound, Eye, EyeOff, UserCheck } from 'lucide-react';
 import { useToast } from '@/components/ui/ToastContext';
 import Link from 'next/link';
 
@@ -11,6 +11,7 @@ export default function AdminLoginPage() {
   const { showToast } = useToast();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
 
@@ -42,10 +43,16 @@ export default function AdminLoginPage() {
     }
   };
 
-  const fillDemoCredentials = () => {
+  const fillOwnerCredentials = () => {
+    setEmail('ainews833@gmail.com');
+    setPassword('admin123');
+    showToast('Admin credentials filled (ainews833@gmail.com). Click Sign In!', 'info');
+  };
+
+  const fillDefaultCredentials = () => {
     setEmail('admin@affilivault.com');
     setPassword('admin123');
-    showToast('Demo credentials filled! Click Sign In to continue.', 'info');
+    showToast('Default credentials filled (admin@affilivault.com). Click Sign In!', 'info');
   };
 
   return (
@@ -65,22 +72,35 @@ export default function AdminLoginPage() {
           </p>
         </div>
 
-        {/* Demo Credentials Quick Box */}
-        <div className="p-3.5 rounded-2xl bg-indigo-950/40 border border-indigo-800/40 flex items-center justify-between gap-3 text-xs">
+        {/* Quick Credentials Ready Card */}
+        <div className="p-4 rounded-2xl bg-indigo-950/40 border border-indigo-800/40 flex flex-col gap-2.5 text-xs">
           <div className="flex items-center gap-2">
             <KeyRound className="w-4 h-4 text-indigo-400 shrink-0" />
             <div className="flex flex-col text-[11px] text-slate-300">
-              <span className="font-bold text-white">Demo Credentials Ready</span>
-              <span>admin@affilivault.com / admin123</span>
+              <span className="font-bold text-white">Direct Admin Access Credentials:</span>
+              <span className="text-slate-400">Password: <strong className="text-amber-400 font-mono">admin123</strong></span>
             </div>
           </div>
-          <button
-            type="button"
-            onClick={fillDemoCredentials}
-            className="bg-indigo-600 hover:bg-indigo-500 text-white text-[11px] font-bold px-3 py-1.5 rounded-xl transition-colors shrink-0"
-          >
-            Auto Fill
-          </button>
+          
+          <div className="grid grid-cols-2 gap-2 pt-1">
+            <button
+              type="button"
+              id="fill-owner-btn"
+              onClick={fillOwnerCredentials}
+              className="bg-indigo-600 hover:bg-indigo-500 text-white text-[11px] font-bold px-2.5 py-2 rounded-xl transition-colors text-center flex items-center justify-center gap-1.5 shadow-sm"
+            >
+              <UserCheck className="w-3.5 h-3.5" />
+              <span>Fill My Account</span>
+            </button>
+            <button
+              type="button"
+              id="fill-default-btn"
+              onClick={fillDefaultCredentials}
+              className="bg-slate-800 hover:bg-slate-700 text-slate-200 text-[11px] font-bold px-2.5 py-2 rounded-xl transition-colors text-center shadow-sm"
+            >
+              <span>admin@affilivault.com</span>
+            </button>
+          </div>
         </div>
 
         {/* Error Alert */}
@@ -94,42 +114,63 @@ export default function AdminLoginPage() {
         <form onSubmit={handleLogin} className="flex flex-col gap-4">
           <div>
             <label className="text-xs font-bold text-slate-300 block mb-1.5">
-              Email Address
+              Email Address / Username
             </label>
             <div className="relative">
               <Mail className="w-4 h-4 text-slate-500 absolute left-3.5 top-3" />
               <input
-                type="email"
+                type="text"
                 required
+                id="admin-email-input"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="admin@affilivault.com"
-                className="w-full bg-slate-950 border border-slate-800 text-white text-xs rounded-xl pl-10 pr-4 py-2.5 focus:outline-none focus:border-indigo-500"
+                placeholder="ainews833@gmail.com or admin@affilivault.com"
+                className="w-full bg-slate-950 border border-slate-800 text-white text-xs rounded-xl pl-10 pr-4 py-2.5 focus:outline-none focus:border-indigo-500 transition-colors"
               />
             </div>
           </div>
 
           <div>
-            <label className="text-xs font-bold text-slate-300 block mb-1.5">
-              Password
-            </label>
+            <div className="flex items-center justify-between mb-1.5">
+              <label className="text-xs font-bold text-slate-300 block">
+                Password
+              </label>
+              <span className="text-[11px] text-slate-400 font-mono">
+                Default: admin123
+              </span>
+            </div>
             <div className="relative">
               <Lock className="w-4 h-4 text-slate-500 absolute left-3.5 top-3" />
               <input
-                type="password"
+                type={showPassword ? 'text' : 'password'}
                 required
+                id="admin-password-input"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
-                className="w-full bg-slate-950 border border-slate-800 text-white text-xs rounded-xl pl-10 pr-4 py-2.5 focus:outline-none focus:border-indigo-500"
+                className="w-full bg-slate-950 border border-slate-800 text-white text-xs rounded-xl pl-10 pr-10 py-2.5 focus:outline-none focus:border-indigo-500 transition-colors"
               />
+              <button
+                type="button"
+                id="toggle-password-visibility-btn"
+                onClick={() => setShowPassword(!showPassword)}
+                aria-label={showPassword ? 'Hide password' : 'Show password'}
+                className="absolute right-3 top-2.5 p-1 text-slate-400 hover:text-slate-200 transition-colors rounded"
+              >
+                {showPassword ? (
+                  <EyeOff className="w-4 h-4" />
+                ) : (
+                  <Eye className="w-4 h-4" />
+                )}
+              </button>
             </div>
           </div>
 
           <button
             type="submit"
+            id="admin-login-submit-btn"
             disabled={loading}
-            className="mt-2 w-full bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold text-xs py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition-all shadow-md shadow-indigo-600/30 disabled:opacity-50"
+            className="mt-2 w-full bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold text-xs py-3 px-4 rounded-xl flex items-center justify-center gap-2 transition-all shadow-md shadow-indigo-600/30 disabled:opacity-50 active:scale-[0.99]"
           >
             <span>{loading ? 'Signing in...' : 'Sign In to Dashboard'}</span>
             <ArrowRight className="w-4 h-4" />

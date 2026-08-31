@@ -1,0 +1,778 @@
+{
+  "products": [
+    {
+      "id": "prod-sony-wh1000xm5",
+      "title": "Sony WH-1000XM5 Wireless Industry Leading Noise Canceling Headphones",
+      "slug": "sony-wh-1000xm5-wireless-noise-canceling-headphones",
+      "short_description": "Two processors and 8 microphones for unprecedented noise cancellation and crystal-clear hands-free calling.",
+      "description": "The Sony WH-1000XM5 headphones rewrite the rules for distraction-free listening. Two processors control 8 microphones for unprecedented active noise cancellation and exceptional call quality. With a newly developed driver, DSEE Extreme and Hi-Res audio support, the WH-1000XM5 headphones provide awe-inspiring audio quality. Up to 30-hour battery life with quick charging (3 min charge for 3 hours of playback).",
+      "image_url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&auto=format&fit=crop&q=80"
+      ],
+      "price": 29990,
+      "old_price": 34990,
+      "discount": 14,
+      "currency": "₹",
+      "affiliate_url": "https://www.amazon.in/dp/B09XS7JWHH?tag=affilivault-21",
+      "cta_text": "Buy on Amazon",
+      "badge": "Best Seller",
+      "features": [
+        "Industry-leading active noise cancellation with Auto NC Optimizer",
+        "Magnificent sound engineered to perfection with Integrated Processor V1",
+        "Crystal clear hands-free calling with 4 beamforming microphones",
+        "Up to 30-hour battery life with 3-minute quick charging",
+        "Ultra-comfortable lightweight design with soft fit leather"
+      ],
+      "category_id": "cat-electronics",
+      "tag_ids": [
+        "tag-amazonfinds",
+        "tag-audiophile",
+        "tag-gadgets",
+        "tag-tech"
+      ],
+      "status": "published",
+      "is_featured": true,
+      "is_trending": true,
+      "click_count": 482,
+      "rating": 4.8,
+      "rating_count": 4230,
+      "seo_title": "Sony WH-1000XM5 Review & Best Amazon Deals | AffiliVault",
+      "seo_description": "Discover the Sony WH-1000XM5 wireless noise cancelling headphones with 30hr battery and studio sound quality.",
+      "seo_keywords": "Sony WH-1000XM5, noise canceling headphones, wireless bluetooth headphones, best audio deals",
+      "created_at": "2026-08-16T08:31:51.508Z",
+      "updated_at": "2026-08-31T08:31:51.507Z",
+      "published_at": "2026-08-16T08:31:51.508Z"
+    },
+    {
+      "id": "prod-logitech-mx-master-3s",
+      "title": "Logitech MX Master 3S Wireless Performance Mouse with Quiet Clicks",
+      "slug": "logitech-mx-master-3s-wireless-performance-mouse",
+      "short_description": "An iconic mouse remastered with Quiet Clicks, 8K DPI track-on-glass sensor, and MagSpeed electromagnetic scrolling.",
+      "description": "Feel every single moment of your workflow with even more precision, tactility, and performance, thanks to Quiet Clicks and an 8,000 DPI track-on-glass sensor. MagSpeed Electromagnetic scrolling is precise enough to stop on a pixel and quick enough to scroll 1,000 lines in a second. Ergonomic silhouette crafted to support your palm and fingers comfortably throughout long workdays.",
+      "image_url": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=800&auto=format&fit=crop&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=800&auto=format&fit=crop&q=80"
+      ],
+      "price": 8995,
+      "old_price": 10995,
+      "discount": 18,
+      "currency": "₹",
+      "affiliate_url": "https://www.amazon.in/dp/B0B117GM54?tag=affilivault-21",
+      "cta_text": "View on Amazon",
+      "badge": "Editor's Pick",
+      "features": [
+        "8,000 DPI optical sensor that tracks anywhere, even on glass",
+        "Quiet Clicks deliver satisfying soft tactile feedback with 90% less noise",
+        "MagSpeed scrolling with up to 1,000 lines per second speed",
+        "Seamless multi-device Flow control across macOS and Windows",
+        "USB-C quick charging lasting up to 70 days on a full charge"
+      ],
+      "category_id": "cat-office",
+      "tag_ids": [
+        "tag-desksetup",
+        "tag-productivity",
+        "tag-gadgets"
+      ],
+      "status": "published",
+      "is_featured": true,
+      "is_trending": false,
+      "click_count": 318,
+      "rating": 4.9,
+      "rating_count": 8520,
+      "seo_title": "Logitech MX Master 3S Ergonomic Mouse Deals | AffiliVault",
+      "seo_description": "Best price and review for the Logitech MX Master 3S quiet click wireless performance mouse.",
+      "seo_keywords": "Logitech MX Master 3S, ergonomic mouse, wireless mouse, desk setup productivity",
+      "created_at": "2026-08-19T08:31:51.508Z",
+      "updated_at": "2026-08-31T08:31:51.507Z",
+      "published_at": "2026-08-19T08:31:51.508Z"
+    },
+    {
+      "id": "prod-apple-ipad-air-m2",
+      "title": "Apple iPad Air 11-inch (M2 Chip, Liquid Retina Display, 128GB)",
+      "slug": "apple-ipad-air-11-inch-m2-chip",
+      "short_description": "Supercharged by the blazing-fast M2 chip with stunning Liquid Retina display and all-day battery life.",
+      "description": "The redesigned 11-inch iPad Air is supercharged by the astonishingly fast Apple M2 chip. It features a gorgeous Liquid Retina display, a new landscape camera perfect for FaceTime and video calls, and superfast Wi-Fi 6E. It works with the new Apple Pencil Pro and Magic Keyboard, so you can multitask, study, work, play, and create anywhere.",
+      "image_url": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&auto=format&fit=crop&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1561154464-82e9adf32764?w=800&auto=format&fit=crop&q=80"
+      ],
+      "price": 57900,
+      "old_price": 59900,
+      "discount": 3,
+      "currency": "₹",
+      "affiliate_url": "https://www.amazon.in/dp/B0D3J75DDT?tag=affilivault-21",
+      "cta_text": "Buy on Amazon",
+      "badge": "Trending",
+      "features": [
+        "Apple M2 chip with 8-core CPU and 10-core GPU for breakthrough performance",
+        "11-inch Liquid Retina display with P3 wide color and True Tone",
+        "Landscape 12MP Ultra Wide front camera with Center Stage",
+        "Support for Apple Pencil Pro and Apple Pencil (USB-C)",
+        "Touch ID built into the top button for secure authentication"
+      ],
+      "category_id": "cat-tech",
+      "tag_ids": [
+        "tag-tech",
+        "tag-productivity",
+        "tag-amazonfinds"
+      ],
+      "status": "published",
+      "is_featured": true,
+      "is_trending": true,
+      "click_count": 590,
+      "rating": 4.9,
+      "rating_count": 1420,
+      "seo_title": "Apple iPad Air M2 11-inch Review & Best Prices | AffiliVault",
+      "seo_description": "Check out the new Apple iPad Air with M2 processor, stunning Liquid Retina screen, and fast shipping on Amazon.",
+      "seo_keywords": "Apple iPad Air M2, 11 inch tablet, Apple pencil pro, best tablet deals",
+      "created_at": "2026-08-21T08:31:51.508Z",
+      "updated_at": "2026-08-31T08:31:51.507Z",
+      "published_at": "2026-08-21T08:31:51.508Z"
+    },
+    {
+      "id": "prod-ninja-air-fryer-pro",
+      "title": "Ninja AF101 4-in-1 Digital Air Fryer Pro (4-Quart Capacity, Dishwasher Safe)",
+      "slug": "ninja-af101-digital-air-fryer-pro",
+      "short_description": "Crisp with up to 75% less fat than traditional frying methods with 4-quart non-stick basket.",
+      "description": "Now there’s a fast and easy way to cook your favorite meals and snacks. With the Ninja Air Fryer, you can enjoy crispy food with up to 75% less fat than traditional frying methods. The 4-quart capacity allows you to fit up to 2 lbs of french fries. Features a wide temperature range (105°F to 400°F) to gently remove moisture from foods or cook and crisp quickly with convection heat.",
+      "image_url": "https://images.unsplash.com/photo-1584992236310-6edddc08acff?w=800&auto=format&fit=crop&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1584992236310-6edddc08acff?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=800&auto=format&fit=crop&q=80"
+      ],
+      "price": 7499,
+      "old_price": 9999,
+      "discount": 25,
+      "currency": "₹",
+      "affiliate_url": "https://www.amazon.in/dp/B07FDJMC9Q?tag=affilivault-21",
+      "cta_text": "View on Amazon",
+      "badge": "Best Seller",
+      "features": [
+        "4-in-1 versatility: Air Fry, Air Roast, Reheat, and Dehydrate",
+        "4-quart ceramic-coated nonstick basket and crisper plate",
+        "Wide temperature range from 105°F to 400°F",
+        "Easy-to-clean dishwasher-safe parts and compact countertop footprint",
+        "Guilt-free frying with up to 75% less fat than deep frying"
+      ],
+      "category_id": "cat-home-kitchen",
+      "tag_ids": [
+        "tag-home",
+        "tag-smartliving",
+        "tag-amazonfinds"
+      ],
+      "status": "published",
+      "is_featured": false,
+      "is_trending": true,
+      "click_count": 245,
+      "rating": 4.7,
+      "rating_count": 51200,
+      "seo_title": "Ninja 4-in-1 Air Fryer Pro Best Amazon Discount | AffiliVault",
+      "seo_description": "Ninja AF101 4-Quart Air Fryer review, specs and lowest price on Amazon.",
+      "seo_keywords": "Ninja air fryer, kitchen appliances, healthy cooking, low fat air fryer",
+      "created_at": "2026-08-23T08:31:51.508Z",
+      "updated_at": "2026-08-31T08:31:51.507Z",
+      "published_at": "2026-08-23T08:31:51.508Z"
+    },
+    {
+      "id": "prod-keychron-q1-pro",
+      "title": "Keychron Q1 Pro Wireless Custom Mechanical Keyboard (QMK/VIA Hot-Swappable)",
+      "slug": "keychron-q1-pro-wireless-custom-mechanical-keyboard",
+      "short_description": "Full aluminum CNC body with double-gasket design, Bluetooth 5.1 & Type-C wired connectivity.",
+      "description": "The Keychron Q1 Pro is a groundbreaking full metal QMK/VIA wireless custom mechanical keyboard. Along with our signature premium double-gasket design, acoustic foam insulation, and PBT keycaps, the Q1 Pro is engineered for unprecedented tactile typing comfort and customization across Mac and Windows.",
+      "image_url": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800&auto=format&fit=crop&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=800&auto=format&fit=crop&q=80"
+      ],
+      "price": 16999,
+      "old_price": 18999,
+      "discount": 10,
+      "currency": "₹",
+      "affiliate_url": "https://www.amazon.in/dp/B0BWNDS7Z1?tag=affilivault-21",
+      "cta_text": "View on Amazon",
+      "badge": "Editor's Pick",
+      "features": [
+        "Full CNC machined 6063 aluminum body with premium finish",
+        "Double-gasket acoustic mount design for ultra-smooth typing sound",
+        "Wireless Bluetooth 5.1 and wired Type-C connectivity for up to 3 devices",
+        "Fully programmable with QMK and VIA web configurator",
+        "Hot-swappable PCB compatible with 3-pin and 5-pin MX mechanical switches"
+      ],
+      "category_id": "cat-gaming",
+      "tag_ids": [
+        "tag-gaming",
+        "tag-desksetup",
+        "tag-gadgets"
+      ],
+      "status": "published",
+      "is_featured": true,
+      "is_trending": false,
+      "click_count": 280,
+      "rating": 4.8,
+      "rating_count": 940,
+      "seo_title": "Keychron Q1 Pro Custom Mechanical Keyboard | AffiliVault",
+      "seo_description": "Experience premium typing with Keychron Q1 Pro aluminum mechanical keyboard with hot-swap switches.",
+      "seo_keywords": "Keychron Q1 Pro, mechanical keyboard, wireless custom keyboard, gaming keyboard",
+      "created_at": "2026-08-24T08:31:51.508Z",
+      "updated_at": "2026-08-31T08:31:51.507Z",
+      "published_at": "2026-08-24T08:31:51.508Z"
+    },
+    {
+      "id": "prod-garmin-forerunner-265",
+      "title": "Garmin Forerunner 265 GPS Running Smartwatch with Vibrant AMOLED Display",
+      "slug": "garmin-forerunner-265-gps-running-smartwatch",
+      "short_description": "Brilliant 1.3” AMOLED touchscreen display with advanced training metrics and recovery insights.",
+      "description": "Plan your race strategy with the Garmin Forerunner 265 GPS running smartwatch. With a brilliant AMOLED touchscreen display, personalized daily suggested workouts, training readiness score, and multi-band GPS with SatIQ technology, you get superior positioning accuracy and battery life up to 13 days in smartwatch mode.",
+      "image_url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&auto=format&fit=crop&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=800&auto=format&fit=crop&q=80"
+      ],
+      "price": 43990,
+      "old_price": 49990,
+      "discount": 12,
+      "currency": "₹",
+      "affiliate_url": "https://www.amazon.in/dp/B0BSLCK2C7?tag=affilivault-21",
+      "cta_text": "Buy on Amazon",
+      "badge": "Trending",
+      "features": [
+        "Brilliant 1.3” colorful AMOLED touchscreen with traditional button controls",
+        "Training readiness score based on sleep quality, recovery, and HRV status",
+        "Multi-band GPS with SatIQ technology for pinpoint navigation accuracy",
+        "Up to 13 days of battery life in smartwatch mode and 20 hours in GPS mode",
+        "Built-in wrist-based running dynamics and power measurements"
+      ],
+      "category_id": "cat-fitness",
+      "tag_ids": [
+        "tag-fitnessgoals",
+        "tag-gadgets",
+        "tag-tech"
+      ],
+      "status": "published",
+      "is_featured": false,
+      "is_trending": true,
+      "click_count": 195,
+      "rating": 4.8,
+      "rating_count": 1820,
+      "seo_title": "Garmin Forerunner 265 Running Smartwatch Deals | AffiliVault",
+      "seo_description": "Garmin Forerunner 265 AMOLED GPS fitness smartwatch specs, features and Amazon affiliate purchase link.",
+      "seo_keywords": "Garmin Forerunner 265, running watch, AMOLED GPS smartwatch, fitness tracker",
+      "created_at": "2026-08-25T08:31:51.508Z",
+      "updated_at": "2026-08-31T08:31:51.507Z",
+      "published_at": "2026-08-25T08:31:51.508Z"
+    },
+    {
+      "id": "prod-anker-737-powerbank",
+      "title": "Anker 737 Power Bank (PowerCore 24K, 140W Fast Charging with Smart Digital Display)",
+      "slug": "anker-737-power-bank-24000mah-140w",
+      "short_description": "Equipped with Power Delivery 3.1 and bi-directional 140W charging technology to quickly recharge laptops and phones.",
+      "description": "Ultra-Powerful Two-Way Charging: Equipped with the latest Power Delivery 3.1 and bi-directional technology to quickly recharge the portable charger or get a 140W ultra-powerful charge. High Capacity: Featuring a 24,000mAh battery capacity, juice up an iPhone 13 almost 5 times or a 2021 iPad Pro 12.9\" 1.3 times. Smart Digital Display: Easy-to-read smart screen shows the output and input wattage and estimated recharge time.",
+      "image_url": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=800&auto=format&fit=crop&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=800&auto=format&fit=crop&q=80"
+      ],
+      "price": 11999,
+      "old_price": 14999,
+      "discount": 20,
+      "currency": "₹",
+      "affiliate_url": "https://www.amazon.in/dp/B09VPHVT2Z?tag=affilivault-21",
+      "cta_text": "View on Amazon",
+      "badge": "Hot Deal",
+      "features": [
+        "140W ultra-fast two-way charging with Power Delivery 3.1",
+        "24,000mAh colossal battery capacity to charge MacBook, phones, and drones",
+        "Smart digital color display showing real-time watts, battery health & time",
+        "ActiveShield 2.0 temperature protection monitoring thermals 3M times a day",
+        "Simultaneous 3-device charging (2 USB-C and 1 USB-A port)"
+      ],
+      "category_id": "cat-tech",
+      "tag_ids": [
+        "tag-tech",
+        "tag-gadgets",
+        "tag-amazonfinds"
+      ],
+      "status": "published",
+      "is_featured": true,
+      "is_trending": true,
+      "click_count": 360,
+      "rating": 4.7,
+      "rating_count": 12400,
+      "seo_title": "Anker 737 24K Power Bank 140W Review & Price | AffiliVault",
+      "seo_description": "Anker 737 PowerCore 24K power bank review and Amazon affiliate deal.",
+      "seo_keywords": "Anker 737, 140W power bank, USB-C laptop portable charger, fast charging",
+      "created_at": "2026-08-26T08:31:51.508Z",
+      "updated_at": "2026-08-31T08:31:51.507Z",
+      "published_at": "2026-08-26T08:31:51.508Z"
+    },
+    {
+      "id": "prod-kindle-paperwhite-16gb",
+      "title": "Kindle Paperwhite (16 GB) – 6.8\" Glare-Free Display with Adjustable Warm Light",
+      "slug": "kindle-paperwhite-16gb-adjustable-warm-light",
+      "short_description": "Now with a 6.8” display and thinner borders, adjustable warm light, up to 10 weeks of battery life, and 20% faster page turns.",
+      "description": "Lose yourself in your book wherever you go. Kindle Paperwhite is thin, lightweight, and travels easily so you can enjoy your favorite books at any time. With our signature 300 ppi glare-free Paperwhite display, it now reads like real paper in any light. Waterproof (IPX8) so you’re free to read at the beach or in the bath.",
+      "image_url": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=800&auto=format&fit=crop&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=800&auto=format&fit=crop&q=80"
+      ],
+      "price": 14999,
+      "old_price": 16999,
+      "discount": 11,
+      "currency": "₹",
+      "affiliate_url": "https://www.amazon.in/dp/B08N3TCP2F?tag=affilivault-21",
+      "cta_text": "Buy on Amazon",
+      "badge": "Best Seller",
+      "features": [
+        "6.8” flush-front 300 ppi glare-free display reads like real paper",
+        "Adjustable warm light to shift screen shade from white to amber",
+        "IPX8 waterproof rating built to withstand accidental immersion",
+        "Up to 10 weeks of battery life on a single USB-C charge",
+        "16 GB storage to hold thousands of books, magazines, and audiobooks"
+      ],
+      "category_id": "cat-tech",
+      "tag_ids": [
+        "tag-amazonfinds",
+        "tag-productivity",
+        "tag-tech"
+      ],
+      "status": "published",
+      "is_featured": false,
+      "is_trending": false,
+      "click_count": 210,
+      "rating": 4.7,
+      "rating_count": 28400,
+      "seo_title": "Kindle Paperwhite 16GB Best Amazon Price | AffiliVault",
+      "seo_description": "Kindle Paperwhite 16GB e-reader with warm light and waterproof design on Amazon.",
+      "seo_keywords": "Kindle Paperwhite, Amazon Kindle, ebook reader, warm light kindle",
+      "created_at": "2026-08-27T08:31:51.508Z",
+      "updated_at": "2026-08-31T08:31:51.507Z",
+      "published_at": "2026-08-27T08:31:51.508Z"
+    },
+    {
+      "id": "prod-dji-osmo-pocket-3",
+      "title": "DJI Osmo Pocket 3 Gimbal Camera (1-Inch CMOS Sensor, 4K/120fps, 2-Inch Rotatable Touchscreen)",
+      "slug": "dji-osmo-pocket-3-gimbal-camera",
+      "short_description": "Capture stunning steady footage with a 1-inch CMOS sensor, 4K/120fps video, and 3-axis mechanical stabilization.",
+      "description": "The all-new DJI Osmo Pocket 3 features a powerful 1-inch CMOS sensor that puts detail-rich imaging in the palm of your hand. With a 2-inch rotatable OLED touchscreen and full-pixel fast focusing, go horizontal or vertical for more precise awareness and control. 4K/120fps, three-axis mechanical stabilization, and a host of intelligent features make Pocket 3 ready for any moving moment.",
+      "image_url": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&auto=format&fit=crop&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&auto=format&fit=crop&q=80"
+      ],
+      "price": 53990,
+      "old_price": 57990,
+      "discount": 7,
+      "currency": "₹",
+      "affiliate_url": "https://www.amazon.in/dp/B0CHM7XVDW?tag=affilivault-21",
+      "cta_text": "View on Amazon",
+      "badge": "New",
+      "features": [
+        "1-Inch CMOS sensor captures clear highlight-shadow details in 4K/120fps",
+        "2-Inch rotatable OLED touch screen with effortless vertical & horizontal shooting",
+        "3-Axis mechanical gimbal stabilization ensures buttery-smooth footage",
+        "ActiveTrack 6.0 maintains subject in center frame automatically",
+        "Fast charging to 80% in just 16 minutes with dual wireless mic support"
+      ],
+      "category_id": "cat-electronics",
+      "tag_ids": [
+        "tag-gadgets",
+        "tag-tech",
+        "tag-amazonfinds"
+      ],
+      "status": "published",
+      "is_featured": true,
+      "is_trending": true,
+      "click_count": 412,
+      "rating": 4.9,
+      "rating_count": 3100,
+      "seo_title": "DJI Osmo Pocket 3 Creator Combo Amazon Deal | AffiliVault",
+      "seo_description": "DJI Osmo Pocket 3 review, 4K video specs, 1-inch sensor, and Amazon price check.",
+      "seo_keywords": "DJI Osmo Pocket 3, 4K vlogging camera, gimbal camera, creator gear",
+      "created_at": "2026-08-28T08:31:51.508Z",
+      "updated_at": "2026-08-31T08:31:51.507Z",
+      "published_at": "2026-08-28T08:31:51.508Z"
+    },
+    {
+      "id": "prod-dyson-supersonic-dryer",
+      "title": "Dyson Supersonic Hair Dryer (Intelligent Heat Control, 5 Styling Attachments)",
+      "slug": "dyson-supersonic-hair-dryer-intelligent-heat-control",
+      "short_description": "Engineered for different hair types with fast drying and no extreme heat to protect natural shine.",
+      "description": "The Dyson Supersonic hair dryer is engineered to protect hair from extreme heat damage, with fast drying and controlled styling to help increase smoothness by 75%, increase shine by up to 132% and decrease frizz and flyaways by up to 61%. Powered by the Dyson digital motor V9 and intelligent heat control.",
+      "image_url": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&auto=format&fit=crop&q=80",
+      "gallery": [
+        "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&auto=format&fit=crop&q=80"
+      ],
+      "price": 34900,
+      "old_price": 39900,
+      "discount": 12,
+      "currency": "₹",
+      "affiliate_url": "https://www.amazon.in/dp/B09V7N86Z2?tag=affilivault-21",
+      "cta_text": "Buy on Amazon",
+      "badge": "Best Seller",
+      "features": [
+        "Fast drying with powerful Dyson digital motor V9 and Air Multiplier technology",
+        "Intelligent heat control measures air temperature over 40 times a second",
+        "5 Magnetic styling attachments including Flyaway tool, Diffuser & Styling Concentrator",
+        "Acoustically tuned motor for quiet styling with minimal vibration",
+        "Lightweight balanced ergonomic design with motor in the handle"
+      ],
+      "category_id": "cat-beauty",
+      "tag_ids": [
+        "tag-amazonfinds",
+        "tag-smartliving"
+      ],
+      "status": "published",
+      "is_featured": false,
+      "is_trending": false,
+      "click_count": 188,
+      "rating": 4.8,
+      "rating_count": 6700,
+      "seo_title": "Dyson Supersonic Hair Dryer Deals on Amazon | AffiliVault",
+      "seo_description": "Dyson Supersonic hair dryer specs, attachments, and genuine Amazon deal.",
+      "seo_keywords": "Dyson Supersonic, hair dryer, luxury beauty gadgets, styling tools",
+      "created_at": "2026-08-29T08:31:51.508Z",
+      "updated_at": "2026-08-31T08:31:51.507Z",
+      "published_at": "2026-08-29T08:31:51.508Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-tech",
+      "name": "Technology",
+      "slug": "technology",
+      "description": "Laptops, tablets, smart accessories, and cutting-edge personal tech.",
+      "icon": "Laptop",
+      "image_url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&auto=format&fit=crop&q=80",
+      "is_active": true,
+      "display_order": 1
+    },
+    {
+      "id": "cat-electronics",
+      "name": "Electronics & Audio",
+      "slug": "electronics",
+      "description": "Premium headphones, wireless earbuds, soundbars, and high-fidelity audio.",
+      "icon": "Headphones",
+      "image_url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
+      "is_active": true,
+      "display_order": 2
+    },
+    {
+      "id": "cat-home-kitchen",
+      "name": "Home & Kitchen",
+      "slug": "home-kitchen",
+      "description": "Smart kitchen appliances, espresso makers, air fryers, and modern home decor.",
+      "icon": "Home",
+      "image_url": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600&auto=format&fit=crop&q=80",
+      "is_active": true,
+      "display_order": 3
+    },
+    {
+      "id": "cat-gaming",
+      "name": "Gaming & Setup",
+      "slug": "gaming",
+      "description": "Mechanical keyboards, ergonomic gaming mice, headsets, and desk accessories.",
+      "icon": "Gamepad2",
+      "image_url": "https://images.unsplash.com/photo-1612287233256-d71a8e9e1c2a?w=600&auto=format&fit=crop&q=80",
+      "is_active": true,
+      "display_order": 4
+    },
+    {
+      "id": "cat-fitness",
+      "name": "Fitness & Health",
+      "slug": "fitness",
+      "description": "Smart fitness watches, massage guns, recovery gear, and wellness essentials.",
+      "icon": "Activity",
+      "image_url": "https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?w=600&auto=format&fit=crop&q=80",
+      "is_active": true,
+      "display_order": 5
+    },
+    {
+      "id": "cat-office",
+      "name": "Office & Productivity",
+      "slug": "office",
+      "description": "Ergonomic chairs, standing desks, desk mats, and productivity powerhouses.",
+      "icon": "Briefcase",
+      "image_url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=600&auto=format&fit=crop&q=80",
+      "is_active": true,
+      "display_order": 6
+    },
+    {
+      "id": "cat-beauty",
+      "name": "Beauty & Personal Care",
+      "slug": "beauty",
+      "description": "Smart grooming tools, precision hair stylers, skincare devices, and self-care.",
+      "icon": "Sparkles",
+      "image_url": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&auto=format&fit=crop&q=80",
+      "is_active": true,
+      "display_order": 7
+    },
+    {
+      "id": "cat-fashion",
+      "name": "Fashion & Wearables",
+      "slug": "fashion",
+      "description": "Timeless watches, minimalist backpacks, eyewear, and travel accessories.",
+      "icon": "Shirt",
+      "image_url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80",
+      "is_active": true,
+      "display_order": 8
+    }
+  ],
+  "tags": [
+    {
+      "id": "tag-amazonfinds",
+      "name": "amazonfinds",
+      "slug": "amazonfinds",
+      "color": "indigo"
+    },
+    {
+      "id": "tag-gadgets",
+      "name": "gadgets",
+      "slug": "gadgets",
+      "color": "blue"
+    },
+    {
+      "id": "tag-tech",
+      "name": "tech",
+      "slug": "tech",
+      "color": "cyan"
+    },
+    {
+      "id": "tag-home",
+      "name": "home",
+      "slug": "home",
+      "color": "emerald"
+    },
+    {
+      "id": "tag-gaming",
+      "name": "gaming",
+      "slug": "gaming",
+      "color": "purple"
+    },
+    {
+      "id": "tag-audiophile",
+      "name": "audiophile",
+      "slug": "audiophile",
+      "color": "amber"
+    },
+    {
+      "id": "tag-desksetup",
+      "name": "desksetup",
+      "slug": "desksetup",
+      "color": "rose"
+    },
+    {
+      "id": "tag-smartliving",
+      "name": "smartliving",
+      "slug": "smartliving",
+      "color": "teal"
+    },
+    {
+      "id": "tag-productivity",
+      "name": "productivity",
+      "slug": "productivity",
+      "color": "violet"
+    },
+    {
+      "id": "tag-fitnessgoals",
+      "name": "fitnessgoals",
+      "slug": "fitnessgoals",
+      "color": "orange"
+    }
+  ],
+  "media": [
+    {
+      "id": "med-1",
+      "name": "sony-headphones.jpg",
+      "url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&auto=format&fit=crop&q=80",
+      "size": "184 KB",
+      "type": "image/jpeg",
+      "created_at": "2026-08-31T08:31:51.507Z"
+    },
+    {
+      "id": "med-2",
+      "name": "logitech-mouse.jpg",
+      "url": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=800&auto=format&fit=crop&q=80",
+      "size": "142 KB",
+      "type": "image/jpeg",
+      "created_at": "2026-08-31T08:31:51.507Z"
+    },
+    {
+      "id": "med-3",
+      "name": "ipad-air.jpg",
+      "url": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&auto=format&fit=crop&q=80",
+      "size": "210 KB",
+      "type": "image/jpeg",
+      "created_at": "2026-08-31T08:31:51.507Z"
+    },
+    {
+      "id": "med-4",
+      "name": "mechanical-keyboard.jpg",
+      "url": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800&auto=format&fit=crop&q=80",
+      "size": "260 KB",
+      "type": "image/jpeg",
+      "created_at": "2026-08-31T08:31:51.507Z"
+    },
+    {
+      "id": "med-5",
+      "name": "air-fryer.jpg",
+      "url": "https://images.unsplash.com/photo-1584992236310-6edddc08acff?w=800&auto=format&fit=crop&q=80",
+      "size": "175 KB",
+      "type": "image/jpeg",
+      "created_at": "2026-08-31T08:31:51.507Z"
+    },
+    {
+      "id": "med-6",
+      "name": "smartwatch.jpg",
+      "url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&auto=format&fit=crop&q=80",
+      "size": "190 KB",
+      "type": "image/jpeg",
+      "created_at": "2026-08-31T08:31:51.507Z"
+    }
+  ],
+  "search_history": [
+    {
+      "id": "sh-1",
+      "query": "noise canceling headphones",
+      "count": 84,
+      "last_searched_at": "2026-08-31T08:31:51.507Z",
+      "results_count": 3
+    },
+    {
+      "id": "sh-2",
+      "query": "mechanical keyboard",
+      "count": 62,
+      "last_searched_at": "2026-08-31T08:31:51.507Z",
+      "results_count": 2
+    },
+    {
+      "id": "sh-3",
+      "query": "air fryer",
+      "count": 53,
+      "last_searched_at": "2026-08-31T08:31:51.507Z",
+      "results_count": 1
+    },
+    {
+      "id": "sh-4",
+      "query": "ipad air m2",
+      "count": 47,
+      "last_searched_at": "2026-08-31T08:31:51.507Z",
+      "results_count": 1
+    },
+    {
+      "id": "sh-5",
+      "query": "wireless mouse",
+      "count": 39,
+      "last_searched_at": "2026-08-31T08:31:51.507Z",
+      "results_count": 2
+    },
+    {
+      "id": "sh-6",
+      "query": "power bank 140w",
+      "count": 28,
+      "last_searched_at": "2026-08-31T08:31:51.507Z",
+      "results_count": 1
+    }
+  ],
+  "click_tracking": [
+    {
+      "id": "clk-1",
+      "product_id": "prod-sony-wh1000xm5",
+      "product_title": "Sony WH-1000XM5 Wireless Headphones",
+      "timestamp": "2026-08-31T06:31:51.508Z",
+      "referrer": "https://google.com",
+      "user_agent": "Mozilla/5.0 Chrome/120.0"
+    },
+    {
+      "id": "clk-2",
+      "product_id": "prod-apple-ipad-air-m2",
+      "product_title": "Apple iPad Air 11-inch (M2)",
+      "timestamp": "2026-08-31T04:31:51.508Z",
+      "referrer": "direct",
+      "user_agent": "Mozilla/5.0 Safari/605.1"
+    },
+    {
+      "id": "clk-3",
+      "product_id": "prod-logitech-mx-master-3s",
+      "product_title": "Logitech MX Master 3S",
+      "timestamp": "2026-08-31T02:31:51.508Z",
+      "referrer": "https://twitter.com",
+      "user_agent": "Mozilla/5.0 Mobile"
+    },
+    {
+      "id": "clk-4",
+      "product_id": "prod-dji-osmo-pocket-3",
+      "product_title": "DJI Osmo Pocket 3 Gimbal Camera",
+      "timestamp": "2026-08-31T00:31:51.508Z",
+      "referrer": "https://youtube.com",
+      "user_agent": "Mozilla/5.0"
+    },
+    {
+      "id": "clk-5",
+      "product_id": "prod-anker-737-powerbank",
+      "product_title": "Anker 737 Power Bank 140W",
+      "timestamp": "2026-08-30T20:31:51.508Z",
+      "referrer": "direct",
+      "user_agent": "Mozilla/5.0"
+    }
+  ],
+  "settings": {
+    "site_name": "AffiliVault",
+    "site_tagline": "Curated Amazon Finds, Verified Deals & Smart Tech Recommendations",
+    "site_description": "AffiliVault is your premier destination for discovering top-rated tech gadgets, smart home appliances, ergonomic gear, and verified Amazon deals tested for quality and value.",
+    "logo_url": "",
+    "favicon_url": "",
+    "public_url": "https://ais-dev-r6hle4hwbxvuuvnhaajq3v-864633695340.asia-east1.run.app",
+    "admin_email": "admin@affilivault.com",
+    "footer_copyright": "© 2026 AffiliVault. All rights reserved.",
+    "currency_symbol": "₹",
+    "amazon_associate_id": "affilivault-21",
+    "default_cta_text": "View on Amazon",
+    "affiliate_disclosure": "AffiliVault is a participant in the Amazon Services LLC Associates Program and Amazon EU Associates Programme, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com and Amazon.in. As an Amazon Associate, we earn from qualifying purchases at zero additional cost to you.",
+    "announcement_text": "🔥 Prime Deal Days: Up to 40% OFF on Top Tech & Smart Home Devices!",
+    "announcement_link": "/products",
+    "show_announcement": true,
+    "default_seo_title": "AffiliVault | Best Amazon Finds, Deals & Product Recommendations",
+    "default_seo_description": "Discover trending Amazon products, expert reviews, and daily discounts on electronics, gadgets, home and gaming gear.",
+    "social_links": {
+      "twitter": "https://twitter.com",
+      "facebook": "https://facebook.com",
+      "instagram": "https://instagram.com",
+      "youtube": "https://youtube.com",
+      "telegram": "https://t.me"
+    }
+  },
+  "admin_users": [
+    {
+      "id": "admin-owner",
+      "email": "ainews833@gmail.com",
+      "password_hash": "f7919a5557c2132a982e834701fe82406888645adc7a00f541a6854042ed7233",
+      "name": "Store Owner (Admin)",
+      "avatar_url": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&auto=format&fit=crop&q=80",
+      "role": "admin",
+      "created_at": "2026-08-31T10:19:26.593Z"
+    },
+    {
+      "id": "admin-1",
+      "email": "admin@affilivault.com",
+      "password_hash": "f7919a5557c2132a982e834701fe82406888645adc7a00f541a6854042ed7233",
+      "name": "Alex Rivera (Lead Editor)",
+      "avatar_url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "role": "admin",
+      "created_at": "2026-08-31T10:19:26.593Z"
+    }
+  ],
+  "contact_messages": [
+    {
+      "id": "msg-1",
+      "name": "Sarah Jenkins",
+      "email": "sarah.j@example.com",
+      "subject": "Product Review Suggestion: Sony XM5",
+      "message": "Hi team, loved your comprehensive breakdown of the XM5! Would love to see a comparison with the Bose QuietComfort Ultra next.",
+      "created_at": "2026-08-30T08:31:51.508Z",
+      "status": "read"
+    }
+  ]
+}
