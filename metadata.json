@@ -1,0 +1,7 @@
+{
+  "name": "AffiliVault",
+  "description": "Amazon Affiliate Product Discovery Platform & WordPress-style CMS Admin Panel",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
